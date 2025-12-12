@@ -12,7 +12,7 @@ find /path/to/miniconda3/envs/medical_reg/bin
 
 
 # Data organization
-The data organization example is shown below: 
+
 ![alt text](image.png)
 
 Each patient folder contains a CT and several CBCT.
