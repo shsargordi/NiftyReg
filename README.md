@@ -15,7 +15,7 @@ find /path/to/miniconda3/envs/medical_reg/bin
 
 ![alt text](image.png)
 
-Each patient folder contains a CT and several CBCT.
+Each patient folder contains a CT and several CBCTs.
 
 
 # Run the script
