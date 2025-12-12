@@ -1,5 +1,4 @@
-# B-spline registration between CT and CBCT of the same patient using NiftyReg.
-# CT–CBCT pairs need affine registration before using the B-spline.
+# B-spline registration between CT and CBCT of the same patient using NiftyReg. CT–CBCT pairs need affine registration before using the B-spline.
 
 
 # Create environment
