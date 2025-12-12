@@ -7,7 +7,7 @@ conda env create -f environment.yml
 # Activate
 conda activate medical_reg
 
-# Search for bin anywhere in your environment 
+# Search for bin anywhere in your environment (This address is needed in bspline.py.)
 find /path/to/miniconda3/envs/medical_reg/bin 
 
 
