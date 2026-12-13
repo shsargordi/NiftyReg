@@ -28,3 +28,11 @@ NCC will be saved for each patient in the dataDeformed folder as ncc_scores.txt.
 
 # For more information on the B-spline command in NiftyReg, use:
 reg_f3d --help
+
+---
+
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
